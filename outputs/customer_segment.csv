@@ -1,0 +1,4 @@
+customer_id,customer_name,total_purchase_amount,customer_segment
+1,"佐藤太郎",129450,"High Value"
+3,"高橋健",30000,"Middle Value"
+2,"鈴木花子",4000,"Low Value"

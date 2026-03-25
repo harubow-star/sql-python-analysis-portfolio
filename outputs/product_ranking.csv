@@ -1,0 +1,6 @@
+product_id,product_name,category,total_quantity_sold,total_sales,sales_rank
+1,"ノートPC",Electronics,1,120000,1
+5,"デスク",Furniture,1,30000,2
+2,"マウス",Electronics,3,9000,3
+4,"ノート",Stationery,5,2500,4
+3,"ボールペン",Stationery,13,1950,5
